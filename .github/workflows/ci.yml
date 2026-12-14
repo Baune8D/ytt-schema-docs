@@ -30,6 +30,13 @@ jobs:
           token: ${{ secrets.GITHUB_TOKEN }}
 
       - run: npm ci
+      # Caches the openapi-generator jar, which openapi-generator-cli otherwise
+      # downloads from Maven Central on every run (rate-limited with HTTP 429).
+      # After npm ci, which deletes node_modules.
+      - uses: actions/cache@v6
+        with:
+          path: node_modules/@openapitools/openapi-generator-cli/versions
+          key: openapi-generator-${{ hashFiles('openapitools.json') }}
       - run: npm run lint
       # Builds the site and copies the files it serves to site/
       - run: npm run pages
