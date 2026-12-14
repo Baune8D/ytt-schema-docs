@@ -1,0 +1,19 @@
+.github/workflows/ci.yml
+  s_87e6f21e7c795a::t_260520a438f709 33-39
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "72eea7e2168c268faf4d0697a4e604f0db7b71a0",
+  "prompts": {},
+  "sessions": {
+    "s_87e6f21e7c795a": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "1270867b-7775-45fc-8e14-30c5a25ea6fe",
+        "model": "unknown"
+      },
+      "human_author": "Morten Larsen <mortenl41@gmail.com>"
+    }
+  }
+}
